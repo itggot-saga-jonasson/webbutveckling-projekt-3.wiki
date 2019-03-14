@@ -1,3 +1,19 @@
+# 2019-03-14
+
+### Vad har jag gjort?
+Jag har jobbat på det estetiska - i det här fallet bilden jag ska ha till bannern högst upp.
+
+### Vad gick bra?
+Jag lyckades skapa en helt ok bild av en galax samt en astronaut. Jag gjorde också skisser på vad jag ska fortsätta med på bilden.
+
+### Vilka problem hade jag?
+Inte direkt ett problem - men jag önskar jag hade haft tid att göra mer. Det känns inte som jag riktigt klarade av någonting.
+
+### Vad ska göras nästa gång?
+Fortsättande på bilder, antagligen.
+
+
+
 # 2019-03-07
 
 ### Vad har jag gjort?

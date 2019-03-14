@@ -10,7 +10,7 @@ Jag lyckades skapa en helt ok bild av en galax samt en astronaut. Jag gjorde ock
 Inte direkt ett problem - men jag önskar jag hade haft tid att göra mer. Det känns inte som jag riktigt klarade av någonting.
 
 ### Vad ska göras nästa gång?
-Fortsättande på bilder, antagligen.
+Fortsättande på bilder, antagligen. Jag hade inte tid att göra bilderna så att de passar alla skärmar på ett bra sätt - just nu är de väldigt stora och alltid samma storlek (om man ser på en telefon kan man inte se alla pixlar på en bild som är 3000px bred ändå och det gör att sidan laddar långsammare), så det behöver jag också fixa.
 
 
 

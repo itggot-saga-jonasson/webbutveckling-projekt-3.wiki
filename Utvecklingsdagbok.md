@@ -1,6 +1,22 @@
 # 2019-03-14
 
 ### Vad har jag gjort?
+Jag förbättrade olika saker så att de fungerade bättre. Man kanske inte kan se en så tydlig skillnad, men jag har jobbat (jag lovar)!
+
+### Vad gick bra?
+Det som inte gick dåligt? Jag hade en del problem jag lyckades lösa, så jag är nöjd!
+
+### Vilka problem hade jag?
+Min informationsbox ville inte sitta på rätt plats ett tag, men jag löste det! :)
+
+### Vad ska göras nästa gång?
+Jobba mer på menyn och kanske koppla in lite mera javascript. Fler bilder behöver också göras.
+
+
+
+# 2019-03-14
+
+### Vad har jag gjort?
 Jag har jobbat på det estetiska - i det här fallet bilden jag ska ha till bannern högst upp.
 
 ### Vad gick bra?

@@ -1,3 +1,18 @@
+# 2019-03-28
+
+### Vad har jag gjort?
+Jag optimerade bildstorlekar enligt skärmens storlek (det är ingen poäng med att behöva ladda ner en bild som är 1000px*1000px om det ska användas till en 40px stor låda). Jag skulle nog kunna göra det bättre, men det är en förbättring från förut. Jag ritade också några fler bilder och skapade nya produkter. Jag har jobbat en del hemma innan också...
+
+### Vad gick bra?
+Det mesta? Jag hade inga direkta problem. Mitt största problem är saknad av tid för att kunna göra allt jag vill.
+
+### Vilka problem hade jag?
+Jag hade inga direkta problem, jag är mest missnöjd över att jag inte haft tid att optimera fler bilder... just nu känner jag att behöva spara tio olika versioner av samma bild och implementera dem på ett bra sätt är väldigt tidskrävande.
+
+### Vad ska göras nästa gång?
+Ingenting? Jag borde vara klar nu... Det är om jag möjligtvis tänker rita fler produktbilder och lägga till, men det ger inget riktigt till sidan förutom att den ser "verkligare" ut.
+
+
 # 2019-03-21
 
 ### Vad har jag gjort?
